@@ -1,5 +1,7 @@
 # pillow-heif
 
+**Trufo build.** `1.8.1+trufo.1` is pillow-heif 1.8.1 built without the x265 encoder, so it decodes HEIC images but cannot encode them. See [LICENSES_bundled.txt](LICENSES_bundled.txt) for the bundled libraries and their licenses.
+
 [![Test](https://github.com/bigcat88/pillow_heif/actions/workflows/test.yml/badge.svg)](https://github.com/bigcat88/pillow_heif/actions/workflows/test.yml)
 [![Wheels](https://github.com/bigcat88/pillow_heif/actions/workflows/wheels.yml/badge.svg)](https://github.com/bigcat88/pillow_heif/actions/workflows/wheels.yml)
 [![docs](https://readthedocs.org/projects/pillow-heif/badge/?version=latest)](https://pillow-heif.readthedocs.io/en/latest/?badge=latest)
